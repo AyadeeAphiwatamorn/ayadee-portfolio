@@ -6,7 +6,7 @@ This portfolio showcases my journey as a Computer Science student, UI/UX Designe
 
 ## 🚀 Live Demo
 
-[View Portfolio](YOUR_DEPLOYMENT_LINK)
+[View Portfolio](https://ayadee-portfolio.vercel.app/)
 
 ---
 

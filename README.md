@@ -1,16 +1,138 @@
-# React + Vite
+# ✨ Ayadee Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern personal portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
 
-Currently, two official plugins are available:
+This portfolio showcases my journey as a Computer Science student, UI/UX Designer, and Full-Stack Developer. It highlights my projects, technical skills, professional experience, leadership roles, and design approach.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[View Portfolio](YOUR_DEPLOYMENT_LINK)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 👩‍💻 About Me
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I'm Ayadee Aphiwatamorn, a Computer Science undergraduate passionate about creating meaningful digital experiences through design and development.
+
+I enjoy transforming ideas into user-friendly, scalable, and visually engaging products by combining thoughtful UI/UX design with modern web technologies.
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+* React.js
+* Vite
+* JavaScript
+* Tailwind CSS
+* Framer Motion
+
+### Design
+
+* Figma
+* Canva
+* Adobe Illustrator
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+* Vercel
+
+---
+
+## 📂 Featured Projects
+
+### CampusSphere
+
+A full-stack student life platform for managing expenses, notes, deadlines, and campus activities.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Firebase
+
+---
+
+### Moodio
+
+A mood tracking application with analytics dashboard and mood history visualization.
+
+**Tech Stack:** React.js, PHP, MySQL
+
+---
+
+### BrainBloom
+
+An online learning platform designed with a strong focus on user experience and accessibility.
+
+**Tech Stack:** HTML, CSS, JavaScript, Figma
+
+---
+
+### MindPiece
+
+An accessibility-focused web application designed to support users with dyslexia.
+
+**Tech Stack:** Figma, UI/UX Design
+
+---
+
+## 🌟 Features
+
+* Responsive Design
+* Light & Dark Theme
+* Smooth Animations
+* Interactive UI Components
+* Project Showcase
+* Skills Overview
+* Experience Timeline
+* Downloadable Resume
+* Contact Section
+
+---
+
+## 📸 Preview
+
+Add screenshots of your portfolio here.
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ayadee-portfolio.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd ayadee-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📬 Contact
+
+**Ayadee Aphiwatamorn**
+
+* LinkedIn: https://linkedin.com/in/Ayadee
+* GitHub: https://github.com/AyadeeAphiwatamorn
+* Email: [ayadee.aphiwatamorn@gmail.com](mailto:ayadee.aphiwatamorn@gmail.com)
+
+---
+
+Built with ❤️ using React, Vite, Tailwind CSS, and Framer Motion.
